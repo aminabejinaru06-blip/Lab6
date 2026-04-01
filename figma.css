@@ -1,0 +1,137 @@
+/* --- containerul principal --- */
+.main-frame {
+    position: relative;
+    width: 1440px;
+    height: 1024px;
+    background: #F5F5F5;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* --- authentication card --- */
+.auth-card-bg {
+    position: absolute;
+    width: 800px;
+    height: 500px;
+    left: 320px;
+    top: 262px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 4px 4px rgba(0, 0, 0, 0.45);
+    border-radius: 30px;
+}
+
+/* panou albastru din dreapta */
+.blue-panel {
+    position: absolute;
+    width: 333px;
+    height: 507px;
+    left: 787px;
+    top: 262px;
+    background: #002B5C; /* Am pus culoarea solidă, în loc de url */
+    border-radius: 0px 30px 30px 0px;
+}
+
+/* --- texte & titluri --- */
+.title-authentication {
+    position: absolute;
+    width: 303px;
+    height: 52px;
+    left: 417px;
+    top: 316px;
+    font-family: 'Istok Web', sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 52px;
+    color: #1A4086;
+}
+
+.subtitle-service {
+    position: absolute;
+    width: 221px;
+    height: 35px;
+    left: 431px;
+    top: 352px;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 24px;
+    color: #000000;
+}
+
+/* --- campuri input (email & parola) --- */
+.input-label {
+    position: absolute;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 24px;
+    color: #46A8E9;
+}
+
+.input-box {
+    box-sizing: border-box;
+    position: absolute;
+    width: 300px;
+    height: 40px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.38);
+    border-radius: 8px;
+}
+
+.input-text-content {
+    position: absolute;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 20px;
+    color: #000000;
+}
+
+/* --- butoane (reusable components) --- */
+.btn-auth-main {
+    position: absolute;
+    width: 300px;
+    height: 33px;
+    left: 366px;
+    top: 633px;
+    background: #ECB80C;
+    border: none;
+    color: #FFFFFF;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.btn-uvt-intranet {
+    box-sizing: border-box;
+    position: absolute;
+    width: 211px;
+    height: 43px;
+    left: 850px;
+    top: 611px;
+    background: #075588;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    font-family: 'Istok Web', sans-serif;
+    text-align: center;
+}
+
+/* --- footer & copyright --- */
+.footer-text {
+    position: absolute;
+    width: 572px;
+    height: 49px;
+    left: 430px;
+    top: 779px;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    color: #46A8E9;
+}
+
+/* mesajul albastru de sub buton */
+.single-login-msg {
+    position: absolute;
+    width: 365px;
+    height: 35px;
+    left: 352px;
+    top: 687px;
+    font-family: 'Istok Web', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: #46A8E9;
+}
